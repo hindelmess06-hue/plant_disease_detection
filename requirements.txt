@@ -1,0 +1,10 @@
+ultralytics>=8.3.0
+torch
+torchvision
+opencv-python-headless
+pillow
+pyyaml
+pandas
+scikit-learn
+matplotlib
+streamlit
